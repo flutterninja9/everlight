@@ -1,7 +1,8 @@
 {
   "name": "everlight",
-  "displayName": "everlight",
+  "displayName": "Everlight",
   "description": "A theme that never becomes tiring, regardless of the hour.",
+  "icon": "images/logo.png",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.108.1"
