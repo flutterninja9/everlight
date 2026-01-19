@@ -1,0 +1,21 @@
+{
+  "name": "everlight",
+  "displayName": "everlight",
+  "description": "A theme that never becomes tiring, regardless of the hour.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Everlight",
+        "uiTheme": "vs",
+        "path": "./themes/Everlight-color-theme.json"
+      }
+    ]
+  }
+}
